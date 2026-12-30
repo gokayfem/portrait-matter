@@ -47,3 +47,25 @@ Start from a clean checkout when changing the source. The tools use `_cache/` to
 ## Studies
 
 The design draws on [GLSL Studies](https://github.com/gokayfem/glsl-studies), especially [gelatin absorption](https://github.com/gokayfem/glsl-studies/blob/main/materials/lib/04_jelly.glsl), [opal domains](https://github.com/gokayfem/glsl-studies/blob/main/materials/lib/10_opal.glsl), [fracture](https://github.com/gokayfem/glsl-studies/blob/main/sculpt/lib/15_fracture.glsl) and [marble relief](https://github.com/gokayfem/glsl-studies/blob/main/volumes/lib/37_marble_relief.glsl). The interactive renderer and material responses were written for this sculpture.
+
+## Citation
+
+If you use this repository in your work, please cite it using the BibTeX below or the [citation metadata](CITATION.cff). Please also cite any third-party work you use.
+
+Repository maintained by [Gökay Aydoğan](https://www.researchgate.net/profile/Goekay-Aydogan-2) at [fal.ai](https://fal.ai) ([ORCID](https://orcid.org/0000-0002-2343-9433) · [gokay@fal.ai](mailto:gokay@fal.ai)).
+
+<details>
+<summary>📚 <i>BibTeX</i></summary>
+
+```bibtex
+@misc{aydogan2026portraitmatter,
+  author       = {Gökay Aydoğan},
+  title        = {{Portrait Matter}},
+  year         = {2026},
+  howpublished = {\url{https://github.com/gokayfem/portrait-matter}},
+  note         = {GitHub repository, fal.ai},
+  url          = {https://github.com/gokayfem/portrait-matter}
+}
+```
+
+</details>
